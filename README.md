@@ -17,7 +17,8 @@ Save and execute the program.<br>
 Observe the obtained transfer function.<br>
 
 ## Program:
-<img width="982" height="903" alt="image" src="https://github.com/user-attachments/assets/bad7ac64-2068-4e13-9afe-0b3e609b0bc4" />
+<img width="283" height="132" alt="image" src="https://github.com/user-attachments/assets/3a354295-d88f-4ac6-a583-ec5c582427c9" />
+
 
 
 ## Output:
